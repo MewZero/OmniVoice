@@ -1,0 +1,6 @@
+张安琪:
+  audio: voices/张安琪.m4a
+  ref_text: 我们现在去哪里
+测试1:
+  audio: voices/测试1.m4a
+  ref_text: null

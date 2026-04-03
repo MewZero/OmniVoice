@@ -31,7 +31,7 @@ examples/exp*/
 venv/
 *.m4a
 
-# discord-bot runtime
-discord-bot/.bot.pid
-discord-bot/bot.log
-discord-bot/voices/
+# ditto-bot runtime
+ditto-bot/.ditto-bot.pid
+ditto-bot/ditto-bot.log
+ditto-bot/voices/
