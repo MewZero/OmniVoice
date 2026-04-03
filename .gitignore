@@ -28,3 +28,10 @@ examples/exp*/
 .claude/
 *.wav
 *.jsonl
+venv/
+*.m4a
+
+# discord-bot runtime
+discord-bot/.bot.pid
+discord-bot/bot.log
+discord-bot/voices/
