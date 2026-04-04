@@ -28,3 +28,10 @@ examples/exp*/
 .claude/
 *.wav
 *.jsonl
+venv/
+*.m4a
+
+# ditto-bot runtime
+ditto-bot/.ditto-bot.pid
+ditto-bot/ditto-bot.log
+ditto-bot/voices/
